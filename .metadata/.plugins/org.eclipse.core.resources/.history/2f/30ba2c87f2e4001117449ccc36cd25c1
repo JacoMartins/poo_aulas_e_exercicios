@@ -1,0 +1,18 @@
+package apostila.aula13;
+
+public class Usuario implements Autenticavel {
+	private String senha;
+	
+	public Usuario(String senha) {
+		this.senha = senha;
+	}
+	
+	public boolean autenticar(String senha) {
+		if(senha.equals(this.senha)) return true;
+		return false;
+	}
+	
+	public String getCredencial() {
+		return this.senha;
+	}
+}

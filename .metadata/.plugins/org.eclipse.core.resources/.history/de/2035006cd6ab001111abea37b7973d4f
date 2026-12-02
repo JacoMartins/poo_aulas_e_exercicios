@@ -1,0 +1,13 @@
+package ap1;
+
+public class Questao4 {
+	// 4) Escreva uma funcao recursiva que conta quantos digitoas de um numero possui 12345 (ex: tem 5 digitos). (4 esc.)
+	
+	public static int recursiveDigitCounter(int num) {
+		return (recursiveDigitCounter(num) % 10 == 0) + (recursiveDigitCounter(num) % 10 == 0);
+	}
+	
+	public static void main(String[] args) {
+		System.out.println(recursiveDigitCounter(12345));
+	}
+}

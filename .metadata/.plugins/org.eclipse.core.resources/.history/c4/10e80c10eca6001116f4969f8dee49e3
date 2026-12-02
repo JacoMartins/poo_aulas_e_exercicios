@@ -1,0 +1,26 @@
+package aulas;
+
+// 9) Verifique se uma matriz 3x3 é simétrica (ou seja, é igual à sua transposta) e exiba o resultado.
+
+public class lista1questao09 {
+	public static void main(String[] args) {
+		int[][] matrix = {
+			{4, 2, 4},
+			{2, 3, 7},
+			{4, 7, 4},
+		};
+		boolean symmetrical_matrix = true;
+		
+		for (int i = 0; i < matrix.length; i++) {
+			for (int j = 1; j < matrix.length - 1; j++) {
+				if (j == i) continue;
+				if (matrix[i][j] != matrix[j][i]) {
+					symmetrical_matrix = false;
+				}
+			}
+		}
+		
+		if (symmetrical_matrix) System.out.println("A matriz e simetrica");
+		else System.out.println("A matriz nao e transposta");
+	}
+}

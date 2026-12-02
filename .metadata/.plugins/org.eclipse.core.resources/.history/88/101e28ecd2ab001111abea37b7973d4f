@@ -1,0 +1,27 @@
+package ap1;
+
+import java.util.Scanner;
+
+public class Questao2 {
+	public static int biggestNum() {
+		Scanner scanner = new Scanner(System.in);
+		int[] nums = {0, 0, 0};
+		int maxNumIndex = 0;
+		
+		for (int i = 0; i < nums.length; i++) {
+			System.out.printf("Insira um numero (%d): ", i);
+			nums[i] = scanner.nextInt();
+			
+			if (nums[i] > nums[maxNumIndex]) maxNumIndex = i;
+		}
+		
+		scanner.close();
+		
+		return nums[maxNumIndex];
+	}
+	
+	public static void main(String[] args) {
+		System.out.println("PROGRAMA INDICADOR DE MAIOR NUMERO -> Insira 3 numeros.");
+		System.out.printf("O maior numero dos 3 numeros inseridos e ", biggestNum());
+	}
+}

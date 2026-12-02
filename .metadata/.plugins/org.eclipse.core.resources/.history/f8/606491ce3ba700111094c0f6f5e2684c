@@ -1,0 +1,48 @@
+package aula06;
+
+public class Calculadora {
+	public static int sum(int a, int b) {
+		return a + b;
+	}
+	
+	public static int subtract(int a, int b) {
+		return a - b;
+	}
+	
+	public static float imc(float peso, float altura) {
+		return peso / (float) Math.pow(altura, 2);
+	}
+	
+	public static int fatorial(int n) {
+		if (n == 1) return 1;
+		return n * fatorial(n - 1);
+	}
+	
+	public static int somatorio(int n) {
+		if (n == 1) return 1;
+		return n + somatorio(n - 1);
+	}
+	
+	public static int fib(int n) {
+		if (n <= 1) return n;
+		else return fib(n - 2) + fib(n + 1);
+	}
+	
+	public static void main(String[] args) {
+		// Chamando e utilizando a funcao
+		
+		int resultado = sum(5, 3);
+		int resultadoSub = subtract(2, 3);
+		float resultadoIMC = imc(74.5f, 1.76f);
+		int resultadoFat = fatorial(5);
+		int resultadoSom = somatorio(100);
+		int resultadoFib = fib(10);
+		
+		System.out.printf("Resultado da soma: %d.\n", resultado);
+		System.out.printf("Resultado da subtracao: %d.\n", resultadoSub);
+		System.out.printf("Resultado do IMC: %f.\n", resultadoIMC);
+		System.out.printf("Resultado do fatorial de 5: %f.\n", resultadoFat);
+		System.out.printf("Resultado do somatorio de 100: %f.\n", resultadoSom);
+		System.out.printf("Resultado do Fibonacci de 50: %f.\n", resultadoFib);
+	}
+}

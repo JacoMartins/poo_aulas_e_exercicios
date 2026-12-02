@@ -1,0 +1,24 @@
+package aulas;
+
+public class aula04exec5 {
+	public static void main(String[] args) {
+		int number = 10;
+		boolean primo = true;
+		
+		if (number == 2 || number == 3) {
+			primo = true;
+		} else {			
+			for (int i = 1; i <=number; i++) {
+//				 && (i != number || i != 1)
+				if (number % 1 != 0 && number % number != 0) {
+					primo = false;
+				} else {
+					primo = true;
+				}
+			}
+		}
+		
+		
+		System.out.println(primo);
+	}
+}

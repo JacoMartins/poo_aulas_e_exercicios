@@ -1,0 +1,13 @@
+package ap1;
+
+public class Questao1 {
+	// 1) Reescreva o seguinte codigo usando operador ternario
+	
+	public static void main(String[] args) {
+		int idade = 17;
+		
+		String status = idade >= 18 ? "Maior de idade" : "Menor de idade";
+		
+		System.out.println("Pessoa de %d anos: %s.", idade, status);
+	}
+}
